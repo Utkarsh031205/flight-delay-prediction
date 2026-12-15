@@ -1,0 +1,6 @@
+{
+  "name": "flight-delay-core",
+  "description": "Predictive Analytics project for 2015 Flight Delays dataset using Python, statsmodels, imblearn, and scikit-learn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
